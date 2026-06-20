@@ -1,0 +1,20 @@
+Sistema operativo: es el software que se encarga de administrar todo el hardware del dispositivo
+(el procesador, memoria, almacenamiento) en mi caso es windows donde es posible que se ejecute 
+el editor de código y la terminal. 
+
+Node.js: es el entorno de ejecucion que me permite usar el lenguaje JavaScript fuera del navegador web
+directamente en el computador o servidor. La funcion princial es interpretar y ejecutar el codigo del archivo
+de backend e interactuando con archivos, bases de datos entre otros.
+
+Aplicacion server.js: es el archivo de texto donde se escribe las instrucciones en JavaScript utilizando
+el framework express para crear la API, definiendo las rutas que existen y que información debe respoder
+el servidor cuando es visitado. 
+
+Puerto: es el punto final de la comunicación o la puerta de entrada dentro de del sistema operativo
+para regular el flujo en la red. Permite que la aplicacion envie y reciba información sin ninguna
+interrupcion. 
+
+Logs: son los registros que la aplicacion imprime en la terminal para monitorear en tiempo real 
+lo que esta haciendo el servidor, saber si se inició correctamente o detectar errores cuando algo
+falla. 
+

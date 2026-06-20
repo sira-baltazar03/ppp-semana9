@@ -1,0 +1,3 @@
+cuando ejecuto node server.js en la terminal responde con "servidor ejecutandose en puerto 3000"
+con la ruta http://localhost:3000 al probarla en el navegador responde con "servidor activo y funcionando"
+con la ruta http://localhost:3000/estado al probarla en el navegador responde con "{"estado":"Servidor funcionando","servicio":"API comunitaria"}"
